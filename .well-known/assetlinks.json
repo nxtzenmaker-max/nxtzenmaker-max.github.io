@@ -1,0 +1,10 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.nxtzenmaker_max.twa",
+    "sha256_cert_fingerprints": [
+      "D8:9C:5B:1B:D5:5F:85:E5:50:94:D5:FC:E9:BB:44:74:36:FC:31:B7:D4:A4:FD:9C:BB:51:99:8B:61:FF:57:9D"
+    ]
+  }
+}]
